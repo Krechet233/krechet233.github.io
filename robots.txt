@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krechet233.github.io/golden-sniper-xau/sitemap.xml
